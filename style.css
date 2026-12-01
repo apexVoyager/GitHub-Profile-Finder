@@ -1,0 +1,86 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #24292f;
+  background: #f6f8fa;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 3rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(1.6rem, 5vw, 2rem);
+}
+
+form,
+#profile {
+  width: min(100%, 28rem);
+  box-sizing: border-box;
+  padding: 1.25rem;
+  background: #fff;
+  border: 1px solid #d0d7de;
+  border-radius: 10px;
+}
+
+form {
+  display: flex;
+  gap: 0.6rem;
+}
+
+input,
+button {
+  min-width: 0;
+  padding: 0.7rem 0.8rem;
+  font: inherit;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+}
+
+input {
+  flex: 1;
+}
+
+button {
+  color: #fff;
+  background: #24292f;
+  border-color: #24292f;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3b434b;
+}
+
+#errorMessage {
+  color: #cf222e;
+}
+
+#profile {
+  margin-top: 1rem;
+}
+
+#profilePic {
+  width: 5rem;
+  height: 5rem;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+#profile h2 {
+  margin-bottom: 0.4rem;
+}
+
+#repos {
+  padding-left: 1.25rem;
+  line-height: 1.8;
+}
+
+
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Account Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>GitHub Profile Finder</h1>
+<div id="form">
+    <input type ="text" id = "username" placeholder = "Enter UserName">
+    <button onclick="fetchData()">Fetch User Details</button><br>
+</div>
+    <p id="errorMessage"></p>
+
+  <div id="profile" style="display: none">
+    <img src="" alt="Profile Picture" id="profilePic">
+    <h2 id="name"></h2>
+    <p id="bio"></p>
+    <p id="followers"></p>
+    <p id="following"></p>
+
+    <h3>Public Repositories:</h3>
+    <ul id="repos"></ul>
+  </div>
+
+    <script src="Script.js"></script>
+</body>
+</html>
