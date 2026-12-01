@@ -1,5 +1,6 @@
 
 
+
 async function fetchData(){
     const profileDiv = document.getElementById("profile");
     const errorMessage = document.getElementById("errorMessage");
